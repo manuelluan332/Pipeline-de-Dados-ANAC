@@ -88,6 +88,7 @@ Anac/
 ├── Dataframes/
 │   ├──Anac.CSV
 |   ├──Anac.json
+|   ├──Anac.xlsx
 |   └──Anac.parquet
 |
 ├── Scripts/
@@ -110,10 +111,13 @@ Anac/
  ##  📊 Visualização do Dashboard
 
 Vislumbre do arquivo feito no power bi para a visualização dos dados da  tabela ANAC
+<img width="1450" height="808" alt="image" src="https://github.com/user-attachments/assets/2790e125-2c22-4a6e-a163-0e3b3945ed4d" />
 
-<img width="1910" height="981" alt="Dashbhoard Anac-py" src="https://github.com/user-attachments/assets/31b5b74d-d017-43ca-9ea7-004eee8ec92c" />
 
 
+
+#### Link do dashboard:
+[Anac Dashboard](https://app.powerbi.com/view?r=eyJrIjoiY2M0MWU2ZTUtNGE4Yi00NzBlLWIxMzktNzMwZjc1NjczODE0IiwidCI6ImEwNmIzZjZjLTgwMTctNGIzZC1iYWJkLWZiZGI4NTY5ZDA5ZCJ9)
 
 
 ## 📜 Referências da Web 
