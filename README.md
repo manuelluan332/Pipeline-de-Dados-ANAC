@@ -62,7 +62,7 @@ pip install -r requirements.txt
 ```
 
 
-### 3.1 Configuração do banco de dados no Visual Studio Code para inserir seus dados : 
+### 3. Configuração do banco de dados no Visual Studio Code para inserir seus dados : 
 
 ```
 DATABASE_URL=postgresql+psycopg2://user:password@localhost:5432/database
